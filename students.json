@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "5292cc52a5fb46cc9038d911",
+    "rollNumber": "CD-001",
+    "name": "Aarav Mehta",
+    "course": "BCA",
+    "semester": 3,
+    "email": "aarav.mehta@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "7d58d0f0d7db1b22471656e1",
+    "rollNumber": "CD-002",
+    "name": "Diya Kapoor",
+    "course": "MBA",
+    "semester": 1,
+    "email": "diya.kapoor@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "6ff979f130cc3e826541634b",
+    "rollNumber": "CD-003",
+    "name": "Rohan Verma",
+    "course": "B.Sc. Physics",
+    "semester": 5,
+    "email": "rohan.verma@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "170cde6e070742bb637aa00a",
+    "rollNumber": "CD-004",
+    "name": "Ishita Rao",
+    "course": "BBA",
+    "semester": 2,
+    "email": "ishita.rao@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "6553f15b42c05325405ccd59",
+    "rollNumber": "CD-005",
+    "name": "Kabir Singh",
+    "course": "BCA",
+    "semester": 3,
+    "email": "kabir.singh@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "df43d134b440140a621e9816",
+    "rollNumber": "CD-006",
+    "name": "Meera Joshi",
+    "course": "B.A. English",
+    "semester": 4,
+    "email": "meera.joshi@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "c8c5457292f4d3bf74f6c963",
+    "rollNumber": "CD-007",
+    "name": "Vihaan Gupta",
+    "course": "MBA",
+    "semester": 2,
+    "email": "vihaan.gupta@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "f0bbbda8ce9f44d9ebf43c89",
+    "rollNumber": "CD-008",
+    "name": "Anaya Desai",
+    "course": "B.Com",
+    "semester": 6,
+    "email": "anaya.desai@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "cf3a4fc5f31d36c5038a39d9",
+    "rollNumber": "CD-009",
+    "name": "Arjun Nair",
+    "course": "BBA",
+    "semester": 4,
+    "email": "arjun.nair@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "9524492cb93c95bb847cd6d0",
+    "rollNumber": "CD-010",
+    "name": "Sara Khan",
+    "course": "B.Sc. Physics",
+    "semester": 1,
+    "email": "sara.khan@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "c0ee7e235f105ee6ce402618",
+    "rollNumber": "CD-011",
+    "name": "Tanmay Jain",
+    "course": "BCA",
+    "semester": 5,
+    "email": "tanmay.jain@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  },
+  {
+    "_id": "82e19aa21c338947aa323287",
+    "rollNumber": "CD-012",
+    "name": "Riya Malhotra",
+    "course": "B.A. English",
+    "semester": 6,
+    "email": "riya.malhotra@example.com",
+    "createdAt": "2026-11-28T18:42:56.800Z",
+    "updatedAt": "2026-11-28T18:42:56.800Z"
+  }
+]

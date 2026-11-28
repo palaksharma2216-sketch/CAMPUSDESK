@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palak Sharma | CampusDesk Student Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-name">Palak Sharma</span>
+      <span class="brand-sub">CampusDesk</span>
+    </div>
+
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="dashboard"><span class="nav-icon">📊</span>Dashboard</button>
+      <button class="nav-item" data-view="students"><span class="nav-icon">👥</span>Students</button>
+      <button class="nav-item" data-view="register"><span class="nav-icon">➕</span>Register Student</button>
+    </nav>
+
+    <div class="storage-badge" id="storageBadge">Checking server...</div>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <div class="main">
+
+    <header class="topbar">
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <p id="pageSubtitle">Overview of students and course-wise statistics</p>
+      </div>
+      <button class="btn btn-primary" id="newStudentBtn">+ Register Student</button>
+    </header>
+
+    <!-- ----- DASHBOARD VIEW ----- -->
+    <section class="view active" id="view-dashboard">
+      <div class="stat-grid">
+        <div class="stat-card">
+          <span class="stat-label">Total Students</span>
+          <span class="stat-value" id="statTotal">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Courses</span>
+          <span class="stat-value" id="statCourses">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Active Semesters</span>
+          <span class="stat-value" id="statSemesters">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Largest Course</span>
+          <span class="stat-value small" id="statTop">-</span>
+        </div>
+      </div>
+
+      <h2 class="section-title">Course-wise Count</h2>
+      <div class="course-grid" id="courseCards"></div>
+
+      <div class="card">
+        <h2 class="section-title">Distribution by Course</h2>
+        <div id="courseBars"></div>
+      </div>
+    </section>
+
+    <!-- ----- STUDENTS VIEW ----- -->
+    <section class="view" id="view-students">
+      <div class="card">
+        <div class="toolbar">
+          <input type="search" id="searchInput" class="input search-input" placeholder="Search by name or roll number" />
+          <select id="courseFilter" class="input">
+            <option value="">All courses</option>
+          </select>
+          <select id="semesterFilter" class="input">
+            <option value="">All semesters</option>
+            <option value="1">Semester 1</option>
+            <option value="2">Semester 2</option>
+            <option value="3">Semester 3</option>
+            <option value="4">Semester 4</option>
+            <option value="5">Semester 5</option>
+            <option value="6">Semester 6</option>
+            <option value="7">Semester 7</option>
+            <option value="8">Semester 8</option>
+          </select>
+          <button class="btn btn-outline" id="clearFiltersBtn">Clear</button>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Semester</th>
+                <th>Email</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="studentTableBody">
+              <tr><td colspan="6" class="empty">Loading students...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----- REGISTER / EDIT VIEW ----- -->
+    <section class="view" id="view-register">
+      <div class="card form-card">
+        <h2 class="section-title" id="formTitle">Register New Student</h2>
+
+        <div class="message error" id="formMessage" hidden></div>
+
+        <form id="studentForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="rollNumber">Roll Number</label>
+              <input class="input" type="text" id="rollNumber" placeholder="e.g. CD-013" />
+            </div>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input class="input" type="text" id="name" placeholder="e.g. Test Student" />
+            </div>
+            <div class="form-group">
+              <label for="course">Course</label>
+              <input class="input" type="text" id="course" list="courseList" placeholder="e.g. BCA" />
+              <datalist id="courseList"></datalist>
+            </div>
+            <div class="form-group">
+              <label for="semester">Semester</label>
+              <select class="input" id="semester">
+                <option value="">Select semester</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="email">Email</label>
+              <input class="input" type="email" id="email" placeholder="e.g. student@example.com" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">Register Student</button>
+            <button type="button" class="btn btn-outline" id="cancelEditBtn" hidden>Cancel Edit</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <p>Developed by <span class="gold">Palak Sharma</span></p>
+      <p class="muted">CampusDesk · Express.js · MongoDB · Mongoose</p>
+    </footer>
+  </div>
+</div>
+
+<div class="toast-container" id="toasts"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
